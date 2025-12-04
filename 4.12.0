@@ -1,0 +1,2 @@
+Requirement already satisfied: beautifulsoup4 in c:\users\bthomas\appdata\local\anaconda3\lib\site-packages (4.12.2)
+Requirement already satisfied: soupsieve>1.2 in c:\users\bthomas\appdata\local\anaconda3\lib\site-packages (from beautifulsoup4) (2.4)
